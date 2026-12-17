@@ -1,0 +1,6 @@
+@DarbarAndCo.API_HostAddress = http://localhost:5290
+
+GET {{DarbarAndCo.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
